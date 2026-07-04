@@ -1,0 +1,6 @@
+{
+  "name": "CuretteIQ",
+  "description": "Premium AI-powered NEET MDS preparation platform with personalized tutoring, adaptive tests, and interactive clinical guides.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
